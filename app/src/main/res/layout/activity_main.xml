@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/title"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Status -->
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/player_x_turn"
+        android:textSize="20sp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Grid -->
+    <GridLayout
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:rowCount="3"
+        android:columnCount="3">
+
+        <Button android:id="@+id/btn00" style="@style/cellStyle"/>
+        <Button android:id="@+id/btn01" style="@style/cellStyle"/>
+        <Button android:id="@+id/btn02" style="@style/cellStyle"/>
+
+        <Button android:id="@+id/btn10" style="@style/cellStyle"/>
+        <Button android:id="@+id/btn11" style="@style/cellStyle"/>
+        <Button android:id="@+id/btn12" style="@style/cellStyle"/>
+
+        <Button android:id="@+id/btn20" style="@style/cellStyle"/>
+        <Button android:id="@+id/btn21" style="@style/cellStyle"/>
+        <Button android:id="@+id/btn22" style="@style/cellStyle"/>
+    </GridLayout>
+
+    <!-- Reset -->
+    <Button
+        android:id="@+id/resetBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/restart"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>
